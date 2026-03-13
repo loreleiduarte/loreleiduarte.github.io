@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>About Me</h1>
+
+    <h3>Welcome to my website</h3>
+
+    <button id="navigationButton">Go to my second page</button>
+
+    <script>
+        const navigationButton = document.getElementById('navigationButton')
+        navigationButton.addEventListener('click', function(){
+            window.location.href = 'second.html';
+        })
+    </script>
+
+    <p id="main">
+        Hi! My name is Lorelei Duarte, and I am a third-year Business Administration and Data Science student concentrating in Corporate Innovation, but this is not where my journey started. I entered college as a math major because I loved the analytical rigor and constant learning the field provided, but discovered my love for the puzzle data science introduced as a field. My major change reflects my core personal belief: we should be constantly learning and evolving throughout life. 
+
+The culmination of my studies, my passion for problem-solving through analytical and innovative thinking, my excitement for the future of digital tools & solutions, and my goal to embrace a student mindset through life have guided my career goals, where I want my career to allow me to constantly grow my knowledge and skills to think in a more exploratory way. I aim to implement this thinking to solve the "puzzles" I initially fell in love with in more of a business setting. I thrive and seek out fast-paced project-based environments that allow me to dive deep and constantly adapt, especially when those environments involve collaborating with others in a team-based setting. Ultimately, I hope to turn complex data into meaningful impact.
+    </p>
+
+    <p class="A">
+        This website highlights my interests, experiences, and goals.
+    </p>
+
+    <img src="headshot.jpeg" alt="Headshot" width="400">
+
+    <p>
+        Contact me:
+        <a href="mailto:duarte.lor@northeastern.edu">Email</a> |
+        <a href="https://www.linkedin.com/in/loreleiduarte/">LinkedIn</a>
+    </p>
+
+    <p>
+        <a href="second.html">Visit my second page</a>
+    </p>
+
+</body>
+</html>
